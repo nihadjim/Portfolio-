@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { Mail, Instagram, Linkedin, Send } from 'lucide-react';
+import { Mail, Instagram, Facebook, Linkedin, Send } from 'lucide-react';
 
 interface ContactProps {
   isMenuOpen?: boolean;
@@ -64,18 +64,21 @@ const Contact: React.FC<ContactProps> = ({ isMenuOpen = false }) => {
               className="w-full flex items-center justify-around px-4"
               animate={{ opacity: isHovered ? 1 : 0, y: isHovered ? 0 : -20 }}
            >
-             <a href="mailto:nihadjim@hotmail.com" className="p-3 rounded-full hover:bg-white/20 text-white transition-colors">
+             <a href="mailto:nihadjim@gmail.com" target="_blank" rel="noopener noreferrer" className="p-3 rounded-full hover:bg-white/20 text-white transition-colors">
                <Mail size={20} />
              </a>
-             <a href="#" className="p-3 rounded-full hover:bg-white/20 text-white transition-colors">
+             <a href="https://www.instagram.com/nihadjim_/" target="_blank" rel="noopener noreferrer" className="p-3 rounded-full hover:bg-white/20 text-white transition-colors">
                <Instagram size={20} />
              </a>
-             <a href="#" className="p-3 rounded-full hover:bg-white/20 text-white transition-colors">
+             <a href="https://www.facebook.com/mdnihadjim" target="_blank" rel="noopener noreferrer" className="p-3 rounded-full hover:bg-white/20 text-white transition-colors">
+               <Facebook size={20} />
+             </a>
+             <a href="https://www.linkedin.com/in/nihadjim/" target="_blank" rel="noopener noreferrer" className="p-3 rounded-full hover:bg-white/20 text-white transition-colors">
                <Linkedin size={20} />
              </a>
-             <button className="bg-blue-600 hover:bg-blue-500 text-white px-5 py-2 rounded-full text-sm font-bold flex items-center gap-2 transition-colors">
+             <a href="https://wa.me/8801341517300" target="_blank" rel="noopener noreferrer" className="bg-blue-600 hover:bg-blue-500 text-white px-5 py-2 rounded-full text-sm font-bold flex items-center gap-2 transition-colors">
                Hire Me <Send size={14} />
-             </button>
+             </a>
            </motion.div>
         </div>
       </motion.div>
