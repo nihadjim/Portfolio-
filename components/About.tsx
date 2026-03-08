@@ -73,10 +73,10 @@ const About: React.FC = () => {
                I help creators and brands stop the scroll. With a focus on retention-based editing, I craft visuals that don't just look good—they perform.
              </p>
 
-             <button className="flex items-center gap-2 text-white font-semibold group-hover:gap-3 transition-all mx-auto md:mx-0">
-               <span>Read More</span>
+             <a href="https://wa.me/8801341517300" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-white font-semibold group-hover:gap-3 transition-all mx-auto md:mx-0">
+               <span>Hire Me</span>
                <ArrowRight size={18} />
-             </button>
+             </a>
           </div>
         </GlassCard>
       </motion.div>

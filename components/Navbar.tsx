@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion, AnimatePresence, Variants } from 'framer-motion';
-import { Menu, X, ArrowUpRight, Instagram, Mail, Linkedin } from 'lucide-react';
+import { Menu, X, ArrowUpRight, Instagram, Facebook, Mail, Linkedin } from 'lucide-react';
 
 const navItems = [
   { label: 'Home', href: '#home', sub: '01' },
@@ -162,11 +162,18 @@ const Navbar: React.FC<NavbarProps> = ({ isOpen, onToggle }) => {
                 variants={menuItemVariants}
                 className="mt-12 flex justify-center gap-6"
               >
-                 {/* Social Mini Links */}
-                 {[Instagram, Mail, Linkedin].map((Icon, i) => (
+                                  {/* Social Mini Links */}
+                 {[
+                   { Icon: Instagram, href: "https://www.instagram.com/nihadjim_/" },
+                   { Icon: Facebook, href: "https://www.facebook.com/mdnihadjim" },
+                   { Icon: Mail, href: "mailto:nihadjim@gmail.com" },
+                   { Icon: Linkedin, href: "https://www.linkedin.com/in/nihadjim/" }
+                 ].map(({ Icon, href }, i) => (
                    <a 
                      key={i} 
-                     href="#" 
+                     href={href}
+                     target="_blank"
+                     rel="noopener noreferrer"
                      className="p-4 rounded-full bg-white/5 border border-white/5 hover:bg-white/10 text-white/70 hover:text-white transition-all hover:scale-110 active:scale-90"
                    >
                      <Icon size={20} />
