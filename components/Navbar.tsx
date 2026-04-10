@@ -1,6 +1,8 @@
 import React from 'react';
 import { motion, AnimatePresence, Variants } from 'framer-motion';
-import { Menu, X, ArrowUpRight, Instagram, Mail, Linkedin } from 'lucide-react';
+import { Menu, X, ArrowUpRight, Instagram, Mail, Linkedin, Twitter, Youtube } from 'lucide-react';
+
+import { EMAIL, SOCIAL_LINKS } from '../constants';
 
 const navItems = [
   { label: 'Home', href: '#home', sub: '01' },
@@ -63,6 +65,14 @@ const Navbar: React.FC<NavbarProps> = ({ isOpen, onToggle }) => {
       transition: { duration: 0.2 } 
     }
   };
+
+  const socialLinks = [
+    { icon: Instagram, href: SOCIAL_LINKS.instagram },
+    { icon: Twitter, href: SOCIAL_LINKS.twitter },
+    { icon: Youtube, href: SOCIAL_LINKS.youtube },
+    { icon: Mail, href: `mailto:${EMAIL}` },
+    { icon: Linkedin, href: SOCIAL_LINKS.linkedin }
+  ];
 
   return (
     <>
@@ -163,10 +173,12 @@ const Navbar: React.FC<NavbarProps> = ({ isOpen, onToggle }) => {
                 className="mt-12 flex justify-center gap-6"
               >
                  {/* Social Mini Links */}
-                 {[Instagram, Mail, Linkedin].map((Icon, i) => (
+                 {socialLinks.map(({ icon: Icon, href }, i) => (
                    <a 
                      key={i} 
-                     href="#" 
+                     href={href} 
+                     target={href.startsWith('mailto') ? undefined : "_blank"}
+                     rel={href.startsWith('mailto') ? undefined : "noopener noreferrer"}
                      className="p-4 rounded-full bg-white/5 border border-white/5 hover:bg-white/10 text-white/70 hover:text-white transition-all hover:scale-110 active:scale-90"
                    >
                      <Icon size={20} />

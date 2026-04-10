@@ -67,3 +67,11 @@ export const SKILLS = [
   { name: 'Sound Design', icon: Zap },
   { name: 'Retention Strategy', icon: TrendingUp },
 ];
+
+export const EMAIL = "nihadjim@gmail.com";
+export const SOCIAL_LINKS = {
+  instagram: "https://www.instagram.com/nihadjim",
+  linkedin: "https://www.linkedin.com/in/nihadjim",
+  twitter: "https://x.com/nihadjim",
+  youtube: "https://youtube.com/@nihadjim",
+};
